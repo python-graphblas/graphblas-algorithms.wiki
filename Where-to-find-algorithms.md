@@ -1,0 +1,17 @@
+Many graph algorithms can be written in GraphBLAS, and, indeed, many already have!  These exist in many different locations and in different forms.
+
+As these resources are investigated closer, please update this wiki with info that will be useful for the next reader, and maybe put the most useful links first.  One of our goals with `graphblas-algorithms` is to create a single location with well-tested, fast, beautiful implementations of graph algorithms.  Many of the referenced algorithms will probably need to be modified and cleaned up.  By targeting the NetworkX API, we inherit a hardened API and, importantly, tests!
+
+- https://docs.google.com/spreadsheets/d/1UYcJ8VICOJovp4ctwXSzm3swB-7dXhGB7Kb2AZIeESA/edit#gid=0
+- https://github.com/GraphBLAS/GraphBLAS-Pointers
+- https://github.com/metagraph-dev/grblas/tree/main/notebooks
+- https://github.com/metagraph-dev/metagraph/tree/main/metagraph/plugins/graphblas
+- https://github.com/metagraph-dev/grblas-recipes
+- https://github.com/GraphBLAS/LAGraph/tree/reorg/experimental/algorithm
+- https://github.com/GraphBLAS/LAGraph/tree/reorg/src/algorithm
+- https://github.com/Graphegon/pygraphblas/tree/main/demo
+- https://github.com/JuliaSparse/SuiteSparseGraphBLAS.jl
+- https://github.com/jessecoleman/gbtl-python-bindings
+- https://github.com/rapidsai/cugraph
+  - This implements the NetworkX API, so looking at what `cugraph` implements may help determine what NetworkX algorithms are implementable and important.
+- https://github.com/gunrock/gunrock
