@@ -10,8 +10,10 @@ As these resources are investigated closer, please update this wiki with info th
 - https://github.com/GraphBLAS/LAGraph/tree/reorg/experimental/algorithm
 - https://github.com/GraphBLAS/LAGraph/tree/reorg/src/algorithm
 - https://github.com/Graphegon/pygraphblas/tree/main/demo
+- https://github.com/GraphBLAS/HPEC21-TriangleCentrality/blob/main/python/tc.py
 - https://github.com/JuliaSparse/SuiteSparseGraphBLAS.jl
 - https://github.com/jessecoleman/gbtl-python-bindings
 - https://github.com/rapidsai/cugraph
   - This implements the NetworkX API, so looking at what `cugraph` implements may help determine what NetworkX algorithms are implementable and important.
+  - They also have lots of notebooks: https://github.com/rapidsai/cugraph/tree/branch-22.06/notebooks/cugraph_benchmarks
 - https://github.com/gunrock/gunrock
