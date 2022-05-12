@@ -2,8 +2,11 @@ Many graph algorithms can be written in GraphBLAS, and, indeed, many already hav
 
 As these resources are investigated closer, please update this wiki with info that will be useful for the next reader, and maybe put the most useful links first.  One of our goals with `graphblas-algorithms` is to create a single location with well-tested, fast, beautiful implementations of graph algorithms.  Many of the referenced algorithms will probably need to be modified and cleaned up.  By targeting the NetworkX API, we inherit a hardened API and, importantly, tests!
 
+If your goal is to implement some algorithms, right now the best approach is probably to look at NetworkX code and find something to your liking :).  There is currently _a lot_ of low-lying fruit that should be straightforward to implement.  Some particularly juicy places to look may be:
 - https://github.com/networkx/networkx/tree/main/networkx/linalg
 - https://github.com/networkx/networkx/tree/main/networkx/algorithms/centrality
+
+Other resources:
 - https://docs.google.com/spreadsheets/d/1UYcJ8VICOJovp4ctwXSzm3swB-7dXhGB7Kb2AZIeESA/edit#gid=0
 - https://github.com/GraphBLAS/GraphBLAS-Pointers
 - https://github.com/metagraph-dev/grblas/tree/main/notebooks
