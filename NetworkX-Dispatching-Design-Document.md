@@ -1,5 +1,3 @@
-This document is intended to track idea and action items related to getting dispatching implemented in NetworkX. 
+This document is intended to track ideas and action items related to getting dispatching implemented in NetworkX. 
 
-First PR https://github.com/networkx/networkx/pull/6688
-
-TODO Make this less ugly
+The first PR relating to dispatching for NetworkX can be found at https://github.com/networkx/networkx/pull/6688
